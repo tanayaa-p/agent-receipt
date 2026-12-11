@@ -82,7 +82,8 @@ Rules:
   `Authorization: Bearer <token>` (401 otherwise); `/health` stays open. The
   server refuses to bind to a non-loopback host unless a token is set.
 - The server never runs commands or reads files named in the input. Only the
-  CLI `--git` flag runs `git diff`, with a fixed argument list (no shell).
+  CLI `--git` flag runs `git diff`, with a fixed argument list and fixed safety
+  flags (no shell); the API spec gives the exact command.
 
 ## Technology
 
